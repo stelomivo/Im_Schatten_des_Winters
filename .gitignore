@@ -1,0 +1,6 @@
+*
+!.gitignore
+!img/
+!img/*
+!index.html
+!README.md
